@@ -3,7 +3,7 @@
 I am a software engineer with particular interests for Cyber Security and AI Safety.
 
 ### 🔭 I’m currently working on
-- Language learning webapp to track vocabulary growth over time - built with Blazor.
+- Polylengua - A language learning webapp to track vocabulary growth over time - built in .NET, Angular.
 - AWS deployment with Terraform.
 
 ### ⚡Featured Projects
@@ -11,7 +11,6 @@ I am a software engineer with particular interests for Cyber Security and AI Saf
 - [Kartoshka Music](https://kmusic.danielspyros.com)
 
 ### 🌱 I’m currently learning
-- Tailwind CSS
 - AWS
 - Terraform
 
